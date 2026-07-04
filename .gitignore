@@ -1,0 +1,24 @@
+# --- Data & downloads ------------------------------------------------------
+data/
+*.tar.gz
+
+# --- Model checkpoints / training outputs / logs ---------------------------
+output/
+lightning_logs/
+*.ckpt
+*.pt
+checkpoints/
+runs/
+
+# --- Python ----------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+# Fine-tuning the IBM/NASA Prithvi geospatial foundation model with terratorch
+# (see notebooks/Prithvi_Finetuning.ipynb).
+#
+# The notebook installs terratorch directly from GitHub main:
+#     pip install git+https://github.com/IBM/terratorch.git
+# terratorch pulls in most of the heavy dependencies itself (torch, lightning,
+# timm, rasterio, ...). Versions are deliberately left UNPINNED: the original
+# Colab notebook did not record exact versions, so I won't invent pins I can't
+# verify from the source.
+
+torch
+terratorch          # or: pip install git+https://github.com/IBM/terratorch.git
+lightning
+rioxarray
+albumentations
+matplotlib
+tensorboard
